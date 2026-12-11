@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rajnath Singh Publishers | Monetize Your Traffic</title>
+<style>
+  .ball{
+    height:100px;
+    width:100px;
+    border:2px solid;
+    border-radius: 50%;
+    background-color: red;
+    animation : bounce 1s linear infinite alternate;
+}
+@keyframes bounce{
+  0%{
+    transform: translateY(20px,0px);
+  }
+  50%{
+    transform: translateY(150px,150px);
+  }
+  100%{
+    transform: translate(300px,360px);
+    background:brown;
+  }
+}
+@keyframes bar1{
+  form{
+    transform: translateX(0px);
+  }
+  to{
+    transform: translateX(350px);
+}
+}
+@keyframes bar2{
+  form{
+    transform: translate(0px,0px);
+  }
+  to{
+    transform: translate(0px,350px);
+}
+}
+  @keyframes spin{
+    0%{
+      transform:rotate(0deg);
+      background:red;
+    }
+    50%{
+      transform: rotate(180deg);
+     background:green;
+     
+    }
+100%{
+  transform: rotate(360deg);
+     background:green;
+}
+  }
+  .blades{
+    animation:spin 1s infinite linear;
+  }
+    
+    
+
+.bar1{
+height:20px;
+  width:100px;
+  border:2px solid;
+  border-radius: 5px;
+  background-color: blue;
+  position:absolute;
+  bottom:230px;
+  animation : bar1 1s linear infinite alternate;
+  
+}
+.bar2{
+height:100px;
+  width:20px;
+  border:2px solid;
+  border-radius: 5px;
+  background-color: blue;
+  position:absolute;
+ animation : bar2 1s infinite linear alternate;
+  top:0;
+}
+.one{
+height:100px;
+  width:20px;
+  border:1px solid;
+  border-radius: 50%;
+  background-color: blue;
+  position:absolute;
+ top:40%;
+ left:38%;
+  
+}
+.two{
+height:20px;
+  width:100px;
+  border:1px solid;
+  border-radius: 50%;
+  background-color: blue;
+  position:absolute;
+  top:47%;
+  left:31%;
+  
+  
+}
+</style>
+</head>
+
+<body>
+<div class="bar bar1"></div>
+<div class="ball"></div>
+<div class="bar bar2"></div>
+
+<div class="bar one"></div>
+<div class="bar two"></div>
+
+</body>
+</html>
